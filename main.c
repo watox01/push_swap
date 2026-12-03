@@ -6,7 +6,7 @@
 /*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 12:22:17 by mwateau           #+#    #+#             */
-/*   Updated: 2026/12/03 15:53:42 by mwateau          ###   ########.fr       */
+/*   Updated: 2026/12/03 16:10:44 by mwateau          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,6 +23,7 @@ int	main(int argc, char **argv)
 		return;
 	while (argv != i)
 	{
+		args = ft_ls
 		args = ft_lstadd_front(args, argv[i]);
 		i++;
 	}

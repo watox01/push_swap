@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   compute_disorder.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
+/*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 14:31:13 by tboutill          #+#    #+#             */
-/*   Updated: 2026/12/03 14:31:31 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/03 16:10:52 by mwateau          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,5 +36,6 @@ float	compute_disorder(t_args *a)
 	}
 	if (total_pairs == 0)
 		return (0.0f);
-	return ((float)mistakes / (float)total_pairs);
+	
+		
 }
