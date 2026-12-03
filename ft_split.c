@@ -6,7 +6,7 @@
 /*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 12:14:48 by mwateau           #+#    #+#             */
-/*   Updated: 2026/12/03 14:02:50 by mwateau          ###   ########.fr       */
+/*   Updated: 2026/12/03 14:44:54 by mwateau          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,11 +72,11 @@ static char	**freewords(char **str, size_t count)
 	return (NULL);
 }
 
-char	**ft_split(char const *s, char c)
+t_args	**ft_split(char const *s, char c)
 {
 	size_t	i;
 	size_t	j;
-	char	**str;
+	ch	**str;
 
 	if (!s)
 		return (NULL);

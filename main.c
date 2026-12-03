@@ -6,7 +6,7 @@
 /*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 12:22:17 by mwateau           #+#    #+#             */
-/*   Updated: 2026/12/03 14:03:54 by mwateau          ###   ########.fr       */
+/*   Updated: 2026/12/03 15:40:10 by mwateau          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,14 +15,18 @@
 int	main(int argc, char **argv)
 {
 	t_args args;
+	int	i;
 
+	i = 1;
 	if (argc == 1)
 		write(2, "Error\n", 6);
-	(void) argv;
-	args = get_args(argc, argv);
+	while (argv != i)
+	{
+		args
+	}
 }
 
-static t_args **get_args(int argc, char **argv)
+static char **get_args(int argc, char **argv)
 {
     char **args;
     int i;
@@ -30,7 +34,7 @@ static t_args **get_args(int argc, char **argv)
 	i = 1;
     if (argc == 2)
         return (ft_split(argv[1], ' '));
-    args = malloc(sizeof(char *) * argc);
+    args = malloc(sizeof(char **));
     if (!args)
         return (NULL);
     while (i < argc)
