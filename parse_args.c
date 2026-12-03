@@ -1,2 +1,18 @@
-a faire
-convertir les chaines en nombres, les verifier
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   parse_args.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/03 12:08:19 by mwateau           #+#    #+#             */
+/*   Updated: 2026/12/03 14:02:50 by mwateau          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "push_swap.h"
+
+int	parse_args(int argc, char **argv, t_args *args)
+{
+	
+}
