@@ -6,7 +6,7 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 12:33:23 by mwateau           #+#    #+#             */
-/*   Updated: 2026/12/04 14:15:27 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/04 14:16:03 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,7 @@ typedef struct s_ctx
 int		main(int argc, char **argv);
 char	**ft_split(char const *s, char c);
 char	*ft_strdup(const char *source);
-t_args	*ft_lstnew(void *content);
-t_args	**ft_lstadd_front(t_args **lst, t_args *new)
+t_node	*ft_lstnew(void *content);
+t_node	**ft_lstadd_front(t_node **lst, t_node *new)
 
 #endif

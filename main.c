@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
+/*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 12:22:17 by mwateau           #+#    #+#             */
-/*   Updated: 2026/12/04 14:13:15 by mwateau          ###   ########.fr       */
+/*   Updated: 2026/12/04 14:16:10 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 int	main(int argc, char **argv)
 {
-	t_args **lst_args;
+	t_node **lst_args;
 	int	args
 	int	i;
 
