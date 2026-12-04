@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
+/*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 12:33:23 by mwateau           #+#    #+#             */
-/*   Updated: 2026/12/03 16:11:34 by mwateau          ###   ########.fr       */
+/*   Updated: 2026/12/04 14:12:54 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,11 +15,18 @@
 
 #include "Printf/ft_printf.h"
 
-typedef struct s_args
+typedef struct s_node
 {
-	void			*content;
-	struct s_args	*next;
-}	t_args;
+	int				value;
+	struct s_node	*next;
+}	t_node;
+
+typedef struct s_ctx
+{
+	t_node	*a;
+	t_node	*b;
+	size_t	ops[11];
+}	t_ctx;
 
 int		main(int argc, char **argv);
 char	**ft_split(char const *s, char c);

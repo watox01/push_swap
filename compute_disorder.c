@@ -3,19 +3,19 @@
 /*                                                        :::      ::::::::   */
 /*   compute_disorder.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
+/*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 14:31:13 by tboutill          #+#    #+#             */
-/*   Updated: 2026/12/03 16:10:52 by mwateau          ###   ########.fr       */
+/*   Updated: 2026/12/04 14:13:09 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-float	compute_disorder(t_args *a)
+float	compute_disorder(t_node *a)
 {
-	t_args	*i;
-	t_args	*j;
+	t_node	*i;
+	t_node	*j;
 	size_t	mistakes;
 	size_t	total_pairs;
 
@@ -28,7 +28,7 @@ float	compute_disorder(t_args *a)
 		while (j)
 		{
 			total_pairs++;
-			if (i->content > j->content)
+			if (i->value > j->value)
 				mistakes++;
 			j = j->next;
 		}
