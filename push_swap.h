@@ -13,7 +13,7 @@
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
 
-#include "Printf/ft_printf.h"
+#include "Printf/ft_printf.h"s
 
 typedef struct s_node
 {

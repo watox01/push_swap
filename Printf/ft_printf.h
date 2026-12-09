@@ -17,6 +17,7 @@
 # include <stdlib.h>
 # include <unistd.h>
 # include <string.h>
+#include <stddef.h>
 
 int		ft_handle_conv(char type, va_list *args);
 int		ft_printf(const char *format, ...);
