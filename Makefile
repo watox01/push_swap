@@ -19,7 +19,7 @@ PRINTF = $(PRINTF_DIR)/libftprintf.a
 CFLAGS = -Wall -Wextra -Werror
 INCLUDES = -I$(PRINTF_DIR)
 
-SRCS = main.c
+SRCS = main.c compute_disorder.c ft_lstaddfront.c ft_lstnew.c parse_args.c
 
 OBJS = $(SRCS:.c=.o)
 

@@ -13,7 +13,7 @@
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
 
-#include "Printf/ft_printf.h"s
+#include "Printf/ft_printf.h"
 
 typedef struct s_node
 {
@@ -29,8 +29,8 @@ typedef struct s_ctx
 }	t_ctx;
 
 int		main(int argc, char **argv);
-t_node	*ft_lstnew(void *content);
-t_node	**ft_lstadd_front(t_node **lst, t_node *new);
+void	ft_lstnew(void *content);
+void	ft_lstadd_front(t_node **lst, t_node *new);
 int		parse_args(int argc, char **argv, t_node *args);
 float	compute_disorder(t_node *a);
 
