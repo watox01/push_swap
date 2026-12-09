@@ -12,11 +12,10 @@
 
 #include "push_swap.h"
 
-t_node **ft_lstadd_front(t_node **lst, t_node *new)
+void ft_lstadd_front(t_node **lst, t_node *new)
 {
 	if (!lst || !new)
-		return ;
+		return;
 	new->next = *lst;
 	*lst = new;
-	return (lst);
 }

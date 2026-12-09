@@ -14,18 +14,18 @@
 
 int	main(int argc, char **argv)
 {
-	t **lst_args;
-	int	args
+	t_node **lst_args;
+	int	args;
 	int	i;
 
 	i = 1;
 	if (argc == 1)
 		write(2, "Error\n", 6);
-		return;
-	while (argv != i)
+		return (0);
+	while (argv[i])
 	{
 		args = ft_lstnew(argv[i]);
-		lst_args = ft_lstadd_front(lst_args, args);
+		ft_lstadd_front(lst_args, args);
 		i++;
 	}
 }

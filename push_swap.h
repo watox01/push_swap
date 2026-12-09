@@ -29,9 +29,9 @@ typedef struct s_ctx
 }	t_ctx;
 
 int		main(int argc, char **argv);
-char	**ft_split(char const *s, char c);
-char	*ft_strdup(const char *source);
 t_node	*ft_lstnew(void *content);
-t_node	**ft_lstadd_front(t_node **lst, t_node *new)
+t_node	**ft_lstadd_front(t_node **lst, t_node *new);
+int		parse_args(int argc, char **argv, t_node *args);
+float	compute_disorder(t_node *a);
 
 #endif
