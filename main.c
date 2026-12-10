@@ -14,18 +14,21 @@
 
 int	main(int argc, char **argv)
 {
-	t_node **lst_args;
-	int	args;
-	int	i;
+	t_node	*lst_args;
+	t_node	*node;
+	int		i;
 
-	i = 1;
+	lst_args = NULL;
 	if (argc == 1)
-		write(2, "Error\n", 6);
 		return (0);
+	i = 1;
 	while (argv[i])
 	{
-		args = ft_lstnew(argv[i]);
-		ft_lstadd_front(lst_args, args);
+		node = ft_lstnew(ft_atoi(argv[i]));
+		if (!node)
+			return (1);   // + libérer la liste
+		ft_lstadd_back(&lst_args, node);
 		i++;
 	}
+	return (0);
 }

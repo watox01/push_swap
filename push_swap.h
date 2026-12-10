@@ -28,8 +28,7 @@ typedef struct s_ctx
 	size_t	ops[11];
 }	t_ctx;
 
-int		main(int argc, char **argv);
-void	ft_lstnew(void *content);
+t_node	*ft_lstnew(int content);
 void	ft_lstadd_front(t_node **lst, t_node *new);
 int		parse_args(int argc, char **argv, t_node *args);
 float	compute_disorder(t_node *a);

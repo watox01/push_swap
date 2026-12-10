@@ -12,7 +12,7 @@
 
 #include "push_swap.h"
 
-void ft_lstnew(void *content)
+t_node	*ft_lstnew(int content)
 {
 	t_node	*new_lst;
 
@@ -21,4 +21,5 @@ void ft_lstnew(void *content)
 		return (NULL);
 	new_lst->value = content;
 	new_lst->next = NULL;
+	return (new_lst);
 }
