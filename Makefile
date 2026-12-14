@@ -6,7 +6,7 @@
 #    By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/14 14:20:31 by tboutill          #+#    #+#              #
-#    Updated: 2026/12/14 18:01:49 by tboutill         ###   ########.fr        #
+#    Updated: 2026/12/14 18:19:09 by tboutill         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -22,7 +22,7 @@ LST_FUNC = $(LST_DIR)/libftlst.a
 CFLAGS = -Wall -Wextra -Werror
 INCLUDES = -I. -I$(PRINTF_DIR) -I$(LST_DIR)
 
-SRCS = main.c compute_disorder.c parse_args.c ft_atoi.c ft_isdigit.c parsingFunction1.c parsingFunction2.c
+SRCS = main.c compute_disorder.c parse_args.c ft_atoi.c ft_isdigit.c ft_strcmp.c parsingFunction1.c parsingFunction2.c
 
 OBJS = $(SRCS:.c=.o)
 

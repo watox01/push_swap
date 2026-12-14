@@ -6,7 +6,7 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 12:08:19 by mwateau           #+#    #+#             */
-/*   Updated: 2026/12/14 17:59:59 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/14 18:26:29 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,23 +15,14 @@
 
 int	parse_args(int argc, char **argv, t_node **args)
 {
-	int		*array;
-	int		size;
-	int		i;
-	char	**flags;
+	int	*array;
+	int	size;
+	int	i;
 
 	if (argc < 2 || !argv || !args)
 		return (1);
-	flags = getFlags(argc, argv);
-	if (!flags)
+	if (!checkModeFlags(argc, argv))
 		return (1);
-	i = 0;
-	while (flags[i])
-	{
-		ft_printf("Flag[%d]: %s\n", i, flags[i]);
-		i++;
-	}
-	free(flags);
 	if (!isValidInt(argv[argc - 1]))
 		return (1);
 	if (!isInIntRange(argv[argc - 1], &size))
