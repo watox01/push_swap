@@ -6,7 +6,7 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 14:31:13 by tboutill          #+#    #+#             */
-/*   Updated: 2026/12/04 14:13:09 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/14 14:05:20 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,6 +36,5 @@ float	compute_disorder(t_node *a)
 	}
 	if (total_pairs == 0)
 		return (0.0f);
-	
-		
+	return ((float)mistakes / (float)total_pairs);
 }

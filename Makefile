@@ -3,10 +3,10 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+         #
+#    By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
-#    Created: 2026/10/27 12:42:28 by mwateau           #+#    #+#              #
-#    Updated: 2026/11/30 15:58:03 by mwateau          ###   ########.fr        #
+#    Created: 2026/12/14 14:20:31 by tboutill          #+#    #+#              #
+#    Updated: 2026/12/14 14:31:34 by tboutill         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -16,32 +16,42 @@ NAME = push_swap
 PRINTF_DIR = Printf
 PRINTF = $(PRINTF_DIR)/libftprintf.a
 
-CFLAGS = -Wall -Wextra -Werror
-INCLUDES = -I$(PRINTF_DIR)
+LST_DIR = lstfunction
+LST_FUNC = $(LST_DIR)/libftlst.a
 
-SRCS = main.c compute_disorder.c ft_lstaddfront.c ft_lstnew.c parse_args.c
+CFLAGS = -Wall -Wextra -Werror
+INCLUDES = -I. -I$(PRINTF_DIR) -I$(LST_DIR)
+
+SRCS = main.c compute_disorder.c parse_args.c ft_atoi.c
 
 OBJS = $(SRCS:.c=.o)
 
 all: $(NAME)
 
-$(NAME): $(PRINTF) $(OBJS)
-	$(CC) $(OBJS) -L$(PRINTF_DIR) -lftprintf -o $(NAME)
+$(NAME): $(PRINTF) $(LST_FUNC) $(OBJS)
+	$(CC) $(OBJS) -L$(LST_DIR) -lftlst -L$(PRINTF_DIR) -lftprintf -o $(NAME)
 
-$(PRINTF):
+$(PRINTF): FORCE
 	$(MAKE) -C $(PRINTF_DIR)
 
-%.o: %.c
+$(LST_FUNC): FORCE
+	$(MAKE) -C $(LST_DIR)
+
+FORCE:
+
+%.o: %.c push_swap.h
 	$(CC) $(CFLAGS) $(INCLUDES) -c $< -o $@
 
 clean:
 	$(MAKE) -C $(PRINTF_DIR) clean
+	$(MAKE) -C $(LST_DIR) clean
 	rm -f $(OBJS)
 
 fclean: clean
 	$(MAKE) -C $(PRINTF_DIR) fclean
+	$(MAKE) -C $(LST_DIR) fclean
 	rm -f $(NAME)
 
 re: fclean all
 
-.PHONY: all clean fclean re
+.PHONY: all clean fclean re FORCE

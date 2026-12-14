@@ -5,19 +5,20 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/30 12:33:23 by mwateau           #+#    #+#             */
-/*   Updated: 2026/12/04 14:16:03 by tboutill         ###   ########.fr       */
+/*   Created: 2026/12/14 14:02:30 by tboutill          #+#    #+#             */
+/*   Updated: 2026/12/14 14:55:35 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
 
-#include "Printf/ft_printf.h"
+# include <stddef.h>
+# include "Printf/ft_printf.h"
 
 typedef struct s_node
 {
-	int				value;
+	int		value;
 	struct s_node	*next;
 }	t_node;
 
@@ -28,9 +29,9 @@ typedef struct s_ctx
 	size_t	ops[11];
 }	t_ctx;
 
-t_node	*ft_lstnew(int content);
-void	ft_lstadd_front(t_node **lst, t_node *new);
-int		parse_args(int argc, char **argv, t_node *args);
+//int		parse_args(int argc, char **argv, t_node *args);
+int		ft_atoi(const char *the_String);
+int		ft_isdigit( int character );
 float	compute_disorder(t_node *a);
 
 #endif

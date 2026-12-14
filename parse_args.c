@@ -3,16 +3,42 @@
 /*                                                        :::      ::::::::   */
 /*   parse_args.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
+/*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 12:08:19 by mwateau           #+#    #+#             */
-/*   Updated: 2026/12/03 14:02:50 by mwateau          ###   ########.fr       */
+/*   Updated: 2026/12/14 15:09:09 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int	parse_args(int argc, char **argv, t_node *args)
+int isValidInt(const char *str) // return 1 if valid, 0 if error
 {
+	int i = 0;
+
+	while (str[i] == ' ' || (str[i] >= 9 && str[i] <= 13))
+		i++;
+
+	if (str[i] == '-' || str[i] == '+')
+	{
+		i ++;
+	}
+
+	while (str[i])
+	{
+		if (!ft_isdigit(str[i]))
+			return 0;
+		i++;
+	}
+	return 1;
+}
+
+int	parse_args(int argc, char **argv, t_node *args) // return 0 if success, 1 if error
+{
+	if (!argc || !argv || !args)
+		return (1);
+	if (argc != 2)
+		return (1);
 	
+	return (0);
 }

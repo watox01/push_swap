@@ -3,10 +3,10 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+         #
+#    By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/10/27 12:42:28 by mwateau           #+#    #+#              #
-#    Updated: 2026/11/30 15:49:48 by mwateau          ###   ########.fr        #
+#    Updated: 2026/12/14 14:21:28 by tboutill         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -27,7 +27,7 @@ all: $(NAME)
 $(NAME): $(OBJS)
 	ar rcs $(NAME) $(OBJS)
 
-%.o: %.c
+%.o: %.c $(HEADER)
 	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
