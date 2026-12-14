@@ -6,13 +6,21 @@
 /*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 15:55:39 by mwateau           #+#    #+#             */
-/*   Updated: 2026/12/14 16:12:17 by mwateau          ###   ########.fr       */
+/*   Updated: 2026/12/14 18:59:43 by mwateau          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "stack.h"
 
+static void	swap_stack(t_node *stack)
+{
+	int	tmp;
 
+	if (!stack || !stack->next)
+		return ;
+	tmp = stack->value;
+	stack->value = stack->next->value;
+	stack->next->value = tmp;
 }
 
 void	sa(t_ctx *ctx)
