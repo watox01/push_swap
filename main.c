@@ -6,7 +6,43 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 12:22:17 by mwateau           #+#    #+#             */
-/*   Updated: 2026/12/14 14:35:10 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/14 17:33:01 by tboutill         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "push_swap.h"
+#include "lstfunction/lstfunction.h"
+
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   main.c                                             :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/30 12:22:17 by mwateau           #+#    #+#             */
+/*   Updated: 2026/12/14 17:15:00 by tboutill         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "push_swap.h"
+#include "lstfunction/lstfunction.h"
+
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   main.c                                             :+:      :+:    :+:   */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "push_swap.h"
+#include "lstfunction/lstfunction.h"
+
+
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   main.c                                             :+:      :+:    :+:   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,34 +52,21 @@
 int	main(int argc, char **argv)
 {
 	t_node	*lst_args;
-	t_node	*node;
-	int		i;
+	t_node	*tmp;
 
 	lst_args = NULL;
 	if (argc == 1)
 		return (0);
-	i = 1;
-	while (i < argc)
+	if (parse_args(argc, argv, &lst_args))
+		return (ft_printf("Error\n"), 1);
+	ft_printf("Arguments valid!\n");
+	tmp = lst_args;
+	while (tmp)
 	{
-		node = ft_lstnew(ft_atoi(argv[i]));
-		if (!node)
-		{
-			ft_lstclear(&lst_args);
-			return (1);
-		}
-		ft_lstadd_back(&lst_args, node);
-		i++;
+		ft_printf("Value: %d\n", tmp->value);
+		tmp = tmp->next;
 	}
-	t_node	*tmp = lst_args;
-
-	// while (tmp)
-	// {
-	// 	ft_printf("%d ", tmp->value);
-	// 	tmp = tmp->next;
-	// }
-	// ft_printf("\nsize = %d\n", (int)ft_lstsize(lst_args));
-	// ft_printf("disorder = %d / 1000\n", (int)(compute_disorder(lst_args) * 1000));
-	
+	ft_printf("Size: %d\n", (int)ft_lstsize(lst_args));
 	ft_lstclear(&lst_args);
 	return (0);
 }
