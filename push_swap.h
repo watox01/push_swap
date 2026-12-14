@@ -6,7 +6,7 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 14:02:30 by tboutill          #+#    #+#             */
-/*   Updated: 2026/12/14 18:00:39 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/14 18:25:58 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,6 +31,7 @@ typedef struct s_ctx
 
 int		ft_atoi(const char *the_String);
 int		ft_isdigit( int character );
+int		ft_strcmp(const char *s1, const char *s2);
 float	compute_disorder(t_node *a);
 int		parse_args(int argc, char **argv, t_node **args);
 int		isValidInt(const char *str);
@@ -39,6 +40,7 @@ int		hasDuplicates(int *array, int size);
 int		count_numbers(const char *str);
 int		*str_to_int_array(const char *str, int *size);
 char	**getFlags(int argc, char **argv);
+int		checkModeFlags(int argc, char **argv);
 int		parse_args(int argc, char **argv, t_node **args);
 
 #endif
