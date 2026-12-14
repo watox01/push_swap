@@ -1,0 +1,38 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   swap.c                                             :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/14 15:55:39 by mwateau           #+#    #+#             */
+/*   Updated: 2026/12/14 16:12:17 by mwateau          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "stack.h"
+
+
+}
+
+void	sa(t_ctx *ctx)
+{
+	swap_stack(ctx->a);
+	ctx->ops[OP_SA]++;
+	ft_printf("sa\n");
+}
+
+void	sb(t_ctx *ctx)
+{
+	swap_stack(ctx->b);
+	ctx->ops[OP_SB]++;
+	ft_printf("sb\n");
+}
+
+void	ss(t_ctx *ctx)
+{
+	swap_stack(ctx->a);
+	swap_stack(ctx->b);
+	ctx->ops[OP_SS]++;
+	ft_printf("ss\n");
+}
