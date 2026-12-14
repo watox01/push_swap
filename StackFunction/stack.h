@@ -6,7 +6,7 @@
 /*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 15:57:45 by mwateau           #+#    #+#             */
-/*   Updated: 2026/12/14 18:49:41 by mwateau          ###   ########.fr       */
+/*   Updated: 2026/12/14 18:59:43 by mwateau          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 # define STACK_H
 
 # include "../push_swap.h"
-#
+# include "../lstfunction/lstfunction.h"
 
 typedef enum e_op
 {
