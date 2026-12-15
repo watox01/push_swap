@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
+/*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/14 14:02:30 by tboutill          #+#    #+#             */
-/*   Updated: 2026/12/14 19:05:18 by mwateau          ###   ########.fr       */
+/*   Created: 2026/12/15 15:34:40 by tboutill          #+#    #+#             */
+/*   Updated: 2026/12/15 15:34:42 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,8 @@
 
 typedef struct s_node
 {
-	int		value;
+	int				value;
+	int				index;
 	struct s_node	*next;
 }	t_node;
 
@@ -30,7 +31,7 @@ typedef struct s_ctx
 }	t_ctx;
 
 int		ft_atoi(const char *the_String);
-int		ft_isdigit( int character );
+int		ft_isdigit(int character);
 int		ft_strcmp(const char *s1, const char *s2);
 float	compute_disorder(t_node *a);
 int		parse_args(int argc, char **argv, t_node **args);
@@ -41,6 +42,14 @@ int		count_numbers(const char *str);
 int		*str_to_int_array(const char *str, int *size);
 char	**getFlags(int argc, char **argv);
 int		checkModeFlags(int argc, char **argv);
-int		parse_args(int argc, char **argv, t_node **args);
+
+void	assign_index(t_node *a);
+void	sort_simple(t_ctx *c);
+void	sort_medium(t_ctx *c);
+void	sort_complex(t_ctx *c);
+void	sort_adaptive(t_ctx *c);
+int		medium_sqrt(int n);
+int		medium_max_pos(t_node *b);
+void	medium_bring_top_b(t_ctx *c, int pos);
 
 #endif

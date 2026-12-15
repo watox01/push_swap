@@ -32,7 +32,7 @@ OBJS = $(SRCS:.c=.o)
 all: $(NAME)
 
 $(NAME): $(PRINTF) $(LST_FUNC) $(STACK_FUNC) $(OBJS)
-	$(CC) $(OBJS) -L$(LST_DIR) -lftlst -L$(PRINTF_DIR) -lftprintf -L$(STACK_DIR) -lftstack -o $(NAME)
+	$(CC) $(OBJS) -L$(LST_DIR) -lftlst -L$(PRINTF_DIR) -lftprintf -L$(STACK_DIR) -o $(NAME)
 
 $(PRINTF): FORCE
 	$(MAKE) -C $(PRINTF_DIR)

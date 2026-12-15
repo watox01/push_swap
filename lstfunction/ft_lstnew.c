@@ -6,7 +6,7 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/30 18:25:12 by tboutill          #+#    #+#             */
-/*   Updated: 2026/12/14 14:03:14 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/15 15:35:04 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,5 +21,6 @@ t_node	*ft_lstnew(int value)
 		return (NULL);
 	node->value = value;
 	node->next = NULL;
+	node->index = 0;
 	return (node);
 }
