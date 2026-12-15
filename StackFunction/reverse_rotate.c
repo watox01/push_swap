@@ -6,7 +6,7 @@
 /*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 18:31:12 by mwateau           #+#    #+#             */
-/*   Updated: 2026/12/14 18:54:17 by mwateau          ###   ########.fr       */
+/*   Updated: 2026/12/15 15:24:32 by mwateau          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,22 +24,22 @@ static void	reverse_rotate_stack(t_node **stack)
 
 void	rra(t_ctx *ctx)
 {
-	reverse_rotate_stack(ctx->a);
+	reverse_rotate_stack(&ctx->a);
 	ctx->ops[OP_RRA]++;
 	ft_printf("rra\n");
 }
 
 void	rrb(t_ctx *ctx)
 {
-	reverse_rotate_stack(ctx->b);
+	reverse_rotate_stack(&ctx->b);
 	ctx->ops[OP_RRB]++;
 	ft_printf("rrb\n");
 }
 
 void	rrr(t_ctx *ctx)
 {
-	reverse_rotate_stack(ctx->a);
-	reverse_rotate_stack(ctx->b);
+	reverse_rotate_stack(&ctx->a);
+	reverse_rotate_stack(&ctx->b);
 	ctx->ops[OP_RRR]++;
 	ft_printf("rrr\n");
 }

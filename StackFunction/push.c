@@ -6,7 +6,7 @@
 /*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 16:12:02 by mwateau           #+#    #+#             */
-/*   Updated: 2026/12/14 16:22:53 by mwateau          ###   ########.fr       */
+/*   Updated: 2026/12/15 15:22:01 by mwateau          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,14 +26,14 @@ static void	push_stack(t_node **src, t_node **dst)
 
 void	pa(t_ctx *ctx)
 {
-	push_stack(ctx->b, ctx->a);
+	push_stack(&ctx->b, &ctx->a);
 	ctx->ops[OP_PA]++;
 	ft_printf("pa\n");
 }
 
 void	pb(t_ctx *ctx)
 {
-	swap_stack(ctx->a, ctx->b);
+	push_stack(&ctx->a, &ctx->b);
 	ctx->ops[OP_PB]++;
 	ft_printf("pb\n");
 }
