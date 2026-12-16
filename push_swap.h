@@ -6,7 +6,7 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 15:34:40 by tboutill          #+#    #+#             */
-/*   Updated: 2026/12/16 17:13:45 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/16 17:38:58 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,13 +35,13 @@ int			ft_isdigit(int character);
 int			ft_strcmp(const char *s1, const char *s2);
 float		compute_disorder(t_node *a);
 int			parse_args(int argc, char **argv, t_node **args);
-int			isValidInt(const char *str);
-int			isInIntRange(const char *str, int *size);
-int			hasDuplicates(int *array, int size);
+int			is_valid_int(const char *str);
+int			is_in_int_range(const char *str, int *size);
+int			has_duplicates(int *array, int size);
 int			count_numbers(const char *str);
 int			*str_to_int_array(const char *str, int *size);
-char		**getFlags(int argc, char **argv);
-int			checkModeFlags(int argc, char **argv);
+char		**get_flags(int argc, char **argv);
+int			check_mode_flags(int argc, char **argv);
 int			has_flag(char **flags, const char *name);
 
 void		assign_index(t_node *a);

@@ -6,7 +6,7 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 14:42:39 by tboutill          #+#    #+#             */
-/*   Updated: 2026/12/16 17:17:22 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/16 17:39:10 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,7 +66,7 @@ int	main(int argc, char **argv)
 	if (argc == 1)
 		return (0);
 	init_ctx(&ctx);
-	flags = getFlags(argc, argv);
+	flags = get_flags(argc, argv);
 	if (parse_args(argc, argv, &ctx.a))
 	{
 		write(2, "Error\n", 6);

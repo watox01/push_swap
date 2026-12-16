@@ -6,7 +6,7 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 12:08:19 by mwateau           #+#    #+#             */
-/*   Updated: 2026/12/16 14:29:31 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/16 17:39:25 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,16 +21,16 @@ int	parse_args(int argc, char **argv, t_node **args)
 
 	if (argc < 2 || !argv || !args)
 		return (1);
-	if (!checkModeFlags(argc, argv))
+	if (!check_mode_flags(argc, argv))
 		return (1);
-	if (!isValidInt(argv[argc - 1]))
+	if (!is_valid_int(argv[argc - 1]))
 		return (1);
-	if (!isInIntRange(argv[argc - 1], &size))
+	if (!is_in_int_range(argv[argc - 1], &size))
 		return (1);
 	array = str_to_int_array(argv[argc - 1], &size);
 	if (!array)
 		return (1);
-	if (!hasDuplicates(array, size))
+	if (!has_duplicates(array, size))
 		return (free(array), 1);
 	i = 0;
 	while (i < size)
