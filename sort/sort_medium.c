@@ -6,12 +6,12 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 15:40:20 by tboutill          #+#    #+#             */
-/*   Updated: 2026/12/15 15:40:21 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/16 14:19:49 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-#include "StackFunction/stack.h"
+#include "../StackFunction/stack.h"
 
 static void	push_chunks(t_ctx *c, int size)
 {

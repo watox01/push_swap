@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   reverse_rotate.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
+/*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 18:31:12 by mwateau           #+#    #+#             */
-/*   Updated: 2026/12/15 15:24:32 by mwateau          ###   ########.fr       */
+/*   Updated: 2026/12/16 14:40:26 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,11 +14,16 @@
 
 static void	reverse_rotate_stack(t_node **stack)
 {
+	t_node	*prev;
 	t_node	*last;
 
 	if (!stack || !*stack || !(*stack)->next)
 		return ;
-	last = ft_lstlast(*stack);
+	prev = *stack;
+	while (prev->next->next)
+		prev = prev->next;
+	last = prev->next;
+	prev->next = NULL;
 	ft_lstadd_front(stack, last);
 }
 

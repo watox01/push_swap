@@ -6,21 +6,20 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 15:40:11 by tboutill          #+#    #+#             */
-/*   Updated: 2026/12/15 15:40:12 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/16 14:54:19 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	sort_adaptive(t_ctx *c)
+const char	*sort_adaptive(t_ctx *ctx)
 {
 	float	disorder;
 
-	disorder = compute_disorder(c->a);
+	disorder = compute_disorder(ctx->a);
 	if (disorder < 0.2f)
-		sort_simple(c);
-	else if (disorder < 0.5f)
-		sort_medium(c);
-	else
-		sort_complex(c);
+		return (sort_simple(ctx), "adaptive / simple");
+	if (disorder < 0.5f)
+		return (sort_medium(ctx), "adaptive / medium");
+	return (sort_complex(ctx), "adaptive / complex");
 }
