@@ -6,7 +6,7 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 14:42:39 by tboutill          #+#    #+#             */
-/*   Updated: 2026/12/16 14:56:37 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/16 17:17:22 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,20 +14,6 @@
 #include <stdlib.h>
 #include "push_swap.h"
 #include "StackFunction/stack.h"
-
-static int	has_flag(char **flags, const char *name)
-{
-	int	i;
-
-	i = 0;
-	while (flags && flags[i])
-	{
-		if (ft_strcmp(flags[i], name) == 0)
-			return (1);
-		i++;
-	}
-	return (0);
-}
 
 static void	init_ctx(t_ctx *ctx)
 {
@@ -64,11 +50,17 @@ static const char	*run_sort(t_ctx *ctx, char **flags)
 	return (sort_adaptive(ctx));
 }
 
+static void	freelst(t_ctx *ctx, char **flags)
+{
+	ft_lstclear(&(ctx->a));
+	free(flags);
+}
+
 int	main(int argc, char **argv)
 {
-	t_ctx	ctx;
-	float	disorder;
-	char	**flags;
+	t_ctx		ctx;
+	float		disorder;
+	char		**flags;
 	const char	*strategy;
 
 	if (argc == 1)
@@ -78,8 +70,7 @@ int	main(int argc, char **argv)
 	if (parse_args(argc, argv, &ctx.a))
 	{
 		write(2, "Error\n", 6);
-		ft_lstclear(&ctx.a);
-		free(flags);
+		freelst(&ctx, flags);
 		return (1);
 	}
 	disorder = compute_disorder(ctx.a);
@@ -90,7 +81,6 @@ int	main(int argc, char **argv)
 		print_bench(&ctx, disorder, strategy);
 		print_list(ctx.a);
 	}
-	ft_lstclear(&ctx.a);
-	free(flags);
+	freelst(&ctx, flags);
 	return (0);
 }

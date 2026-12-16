@@ -6,14 +6,14 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 17:49:43 by tboutill          #+#    #+#             */
-/*   Updated: 2026/12/14 18:25:39 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/16 17:20:13 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 #include <stdlib.h>
 
-static int	countFlags(int argc, char **argv)
+static int	count_flags(int argc, char **argv)
 {
 	int	i;
 	int	count;
@@ -29,13 +29,13 @@ static int	countFlags(int argc, char **argv)
 	return (count);
 }
 
-char	**getFlags(int argc, char **argv)
+char	**get_flags(int argc, char **argv)
 {
 	char	**flags;
 	int		i;
 	int		j;
 
-	flags = malloc(sizeof(char *) * (countFlags(argc, argv) + 1));
+	flags = malloc(sizeof(char *) * (count_flags(argc, argv) + 1));
 	if (!flags)
 		return (NULL);
 	i = 1;
@@ -53,7 +53,7 @@ char	**getFlags(int argc, char **argv)
 	return (flags);
 }
 
-int	checkModeFlags(int argc, char **argv)
+int	check_mode_flags(int argc, char **argv)
 {
 	int	i;
 	int	mode;
@@ -78,4 +78,18 @@ int	checkModeFlags(int argc, char **argv)
 		i++;
 	}
 	return (1);
+}
+
+int	has_flag(char **flags, const char *name)
+{
+	int	i;
+
+	i = 0;
+	while (flags && flags[i])
+	{
+		if (ft_strcmp(flags[i], name) == 0)
+			return (1);
+		i++;
+	}
+	return (0);
 }

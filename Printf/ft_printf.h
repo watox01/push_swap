@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_printf.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mwateau <mwateau@student.42.fr>            +#+  +:+       +#+        */
+/*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 15:06:32 by mwateau           #+#    #+#             */
-/*   Updated: 2026/11/20 13:08:49 by mwateau          ###   ########.fr       */
+/*   Updated: 2026/12/16 17:22:27 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@
 # include <stdlib.h>
 # include <unistd.h>
 # include <string.h>
-#include <stddef.h>
+# include <stddef.h>
 
 int		ft_handle_conv(char type, va_list *args);
 int		ft_printf(const char *format, ...);

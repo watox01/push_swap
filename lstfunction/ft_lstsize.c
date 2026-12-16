@@ -6,7 +6,7 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/30 19:15:04 by tboutill          #+#    #+#             */
-/*   Updated: 2026/12/14 14:03:41 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/16 17:22:36 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,4 +24,3 @@ size_t	ft_lstsize(t_node *lst)
 	}
 	return (count);
 }
-

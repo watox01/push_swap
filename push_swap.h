@@ -6,7 +6,7 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 15:34:40 by tboutill          #+#    #+#             */
-/*   Updated: 2026/12/16 14:54:52 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/16 17:13:45 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,6 +42,7 @@ int			count_numbers(const char *str);
 int			*str_to_int_array(const char *str, int *size);
 char		**getFlags(int argc, char **argv);
 int			checkModeFlags(int argc, char **argv);
+int			has_flag(char **flags, const char *name);
 
 void		assign_index(t_node *a);
 void		sort_simple(t_ctx *c);

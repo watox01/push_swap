@@ -6,7 +6,7 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 17:16:13 by tboutill          #+#    #+#             */
-/*   Updated: 2026/12/14 17:39:18 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/16 17:19:32 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@ int	count_numbers(const char *str)
 	return (count);
 }
 
-int	isValidInt(const char *str)
+int	is_valid_int(const char *str)
 {
 	int	i;
 	int	count;
@@ -59,7 +59,7 @@ int	isValidInt(const char *str)
 	return (count > 0);
 }
 
-int	isInIntRange(const char *str, int *size)
+int	is_in_int_range(const char *str, int *size)
 {
 	long	num;
 	int		i;
@@ -87,7 +87,7 @@ int	isInIntRange(const char *str, int *size)
 	return (1);
 }
 
-int	hasDuplicates(int *array, int size)
+int	has_duplicates(int *array, int size)
 {
 	int	i;
 	int	j;

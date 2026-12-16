@@ -6,7 +6,7 @@
 /*   By: tboutill <boutillont@gmail.com>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 15:56:22 by tboutill          #+#    #+#             */
-/*   Updated: 2026/12/16 14:52:26 by tboutill         ###   ########.fr       */
+/*   Updated: 2026/12/16 17:21:32 by tboutill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -80,7 +80,7 @@ void	print_bench(t_ctx *c, float disorder, const char *strategy)
 	i = 0;
 	while (i < 11)
 		total += c->ops[i++];
-	put_str("[bench] total : ");	
+	put_str("[bench] total : ");
 	put_nbr((long)total);
 	put_str(" ops\n");
 	i = 0;
